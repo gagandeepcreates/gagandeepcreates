@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Gagandeep Reddy</h1>
-- 🔭 I’m currently working on **Machine Learning**
+- 🔭 I’m currently working on Machine Learning Models
 
 - 🌱 I’m currently learning **React & Scikit Learn**
 
